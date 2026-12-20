@@ -35,6 +35,7 @@ QuickBasket-Tableau-Analytics/
 │
 ├── 📁 Dashboard/
 │   └── QuickBasket_Dashboard.png
+│   └── QuickBasket_Dashboard.twbx
 │
 └── 📄 README.md
 ```
