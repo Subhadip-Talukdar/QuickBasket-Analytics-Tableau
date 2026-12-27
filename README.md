@@ -218,19 +218,19 @@ The analysis includes:
 The dashboard helps understand customer purchasing patterns and repeat-order behavior.
 
 ## Key Insights
-
-1. The business generated **₹18,70,610 in Net Sales**.
-2. The overall Profit Margin was **22.70%**.
-3. A total of **5,551 orders** were successfully delivered.
-4. The Average Order Value was **₹337**.
-5. The overall On-Time Delivery Rate was **71.56%**.
-6. Whitefield Hub recorded the highest Net Sales of **₹1,82,213**.
-7. Delhi recorded the highest city-level on-time delivery performance.
-8. Bengaluru recorded the lowest city-level on-time delivery performance.
-9. Evening deliveries were the weakest-performing time slot in Bengaluru.
-10. On-time orders received an average rating of **4.26**, compared with **3.60** for late orders.
-11. Personal Care recorded the highest profit margin.
-12. The dashboard provides insights into customer loyalty and repeat purchasing behavior.
+1. **Net Sales missed the target in all 18 months**, finishing at **96.7% of target** overall.
+2. The business generated **₹18,70,610** in Net Sales.
+3. The overall Profit Margin was **22.70%**.
+4. A total of **5,551** orders were successfully delivered.
+5. The Average Order Value was **₹337**.
+6. The overall On-Time Delivery Rate was **71.56%**.
+7. Whitefield Hub recorded the highest Net Sales of **₹1,82,213** (followed by Koramangala Hub at **₹1,78,799** and Powai Hub at **₹1,76,564**).
+8. Delhi recorded the highest city-level on-time delivery performance (led by **Saket Hub**, **Rohini Hub**, and **Dwarka Hub**).
+9. Bengaluru recorded the lowest city-level on-time delivery performance.
+10. Evening deliveries (**17–21**) were the weakest-performing time slot in Bengaluru at only **29.32% on time**. Increasing rider capacity during the **5 pm to 9 pm** window is recommended to address this bottleneck.
+11. On-time orders received an average rating of **4.26**, compared with **3.60** for late orders (overall average rating: **4.071**).
+12. **Personal Care** recorded the highest profit margin at **33.14%**.
+13. The largest customer segment placed **2–3 orders** (**400 customers**), followed by **4–6 orders** (**342 customers**), highlighting strong repeat purchasing behavior.
 
 ## Conclusions
 
