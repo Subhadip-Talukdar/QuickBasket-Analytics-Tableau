@@ -1,5 +1,5 @@
 # QuickBasket – Retail & Quick Commerce Analytics Dashboard
-
+> **Live Interactive Dashboard:** [View QuickBasket Analytics Dashboard on Tableau Public](https://public.tableau.com/app/profile/subhadip.talukdar/viz/QuickBasketDashboard/QuickBasket)
 ## Introduction
 
 I recently completed a **QuickBasket Retail & Quick Commerce Analytics Dashboard project** focused on transforming retail transaction data into meaningful business and operational insights.
